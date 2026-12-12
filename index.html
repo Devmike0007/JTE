@@ -40,11 +40,11 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
         <a href="#accueil">Accueil</a>
-        <a href="#journal-tv">Journal TV</a>
-        <a href="#publications">Reportages</a>
-        <a href="#services">Magazines</a>
-        <a href="#publications">Scoops &amp; podcasts</a>
-        <a href="#a-propos">À propos</a>
+        <a href="html/journal.html">Journal TV</a>
+        <a href="html/reportages.html">Reportages</a>
+        <a href="html/magazines.html">Magazines</a>
+        <a href="html/scoops_podcasts.html">Scoops &amp; podcasts</a>
+        <a href="html/apropos.html">À propos</a>
         <a class="button button--nav" href="#espace-membres">Espace client</a>
       </nav>
     </div>
@@ -105,7 +105,7 @@
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13 11 22l-9-9V2h11l7 7v4Z"/><circle cx="7" cy="7" r="1"/></svg>Journal TV</span>
           </div>
         </div>
-        <a class="button button--red featured-card__button" href="#publications">Regarder l'émission <span aria-hidden="true">→</span></a>
+        <a class="button button--red featured-card__button" href="html/journal.html#derniere-edition">Découvrir l'édition <span aria-hidden="true">→</span></a>
       </article>
     </section>
 
@@ -123,9 +123,9 @@
           </div>
         </div>
         <div class="article-grid" aria-live="polite">
-          <article class="article-card" data-category="journal-tv" data-video="true">
+          <article class="article-card article-card--lead" data-category="journal-tv" data-video="true">
             <div class="article-card__media">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23DCE7F2'/%3E%3Ccircle cx='650' cy='105' r='88' fill='%23D62828' fill-opacity='.42'/%3E%3Cpath d='M0 370h130V250h95v120h70V165h112v205h83V250h92v120h218v80H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="800" height="450" loading="lazy" decoding="async" alt="Illustration graphique d'un journal télévisé sur les entreprises">
+              <img src="assets/images/workers-factory.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Personnel d&rsquo;usine au travail, photo d&rsquo;illustration">
               <span class="article-card__category">Journal TV</span>
               <span class="article-card__ribbon">À la une</span>
               <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
@@ -141,7 +141,7 @@
 
           <article class="article-card" data-category="reportage" data-video="true">
             <div class="article-card__media">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23E8E2D6'/%3E%3Ccircle cx='640' cy='105' r='82' fill='%23D62828' fill-opacity='.48'/%3E%3Cpath d='M0 375h90V230h110v145h74V190h120v185h96V245h115v130h195v75H0Z' fill='%230B1F4B' fill-opacity='.78'/%3E%3C/svg%3E" width="800" height="450" loading="lazy" decoding="async" alt="Illustration graphique d'un reportage sur les relations professionnelles">
+              <img src="assets/images/editorial-meeting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
               <span class="article-card__category">Reportage</span>
               <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
               <span class="article-card__duration">08 min</span>
@@ -156,7 +156,7 @@
 
           <article class="article-card" data-category="magazine" data-video="true">
             <div class="article-card__media">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23DDE9E7'/%3E%3Ccircle cx='650' cy='100' r='90' fill='%23D62828' fill-opacity='.4'/%3E%3Cpath d='M0 370h120V255h94v115h93V175h108v195h70V230h104v140h211v80H0Z' fill='%230B1F4B' fill-opacity='.77'/%3E%3C/svg%3E" width="800" height="450" loading="lazy" decoding="async" alt="Illustration graphique d'un magazine sur les innovations en entreprise">
+              <img src="assets/images/editorial-meeting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
               <span class="article-card__category">Magazine</span>
               <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
               <span class="article-card__duration">15 min</span>
@@ -171,7 +171,7 @@
 
           <article class="article-card" data-category="scoop" data-video="false">
             <div class="article-card__media">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23E8DDE1'/%3E%3Ccircle cx='640' cy='100' r='86' fill='%23D62828' fill-opacity='.48'/%3E%3Cpath d='M0 370h94V238h112v132h75V165h110v205h91V238h108v132h210v80H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="800" height="450" loading="lazy" decoding="async" alt="Illustration graphique sur l'actualité des entreprises">
+              <img src="assets/images/editorial-meeting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
               <span class="article-card__category">Scoop</span>
               <span class="article-card__duration">Article</span>
             </div>
@@ -185,7 +185,7 @@
 
           <article class="article-card" data-category="podcast" data-video="true">
             <div class="article-card__media">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23E3E4F0'/%3E%3Ccircle cx='650' cy='105' r='88' fill='%23D62828' fill-opacity='.42'/%3E%3Cpath d='M0 375h105V235h105v140h78V185h110v190h88V250h110v125h204v75H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="800" height="450" loading="lazy" decoding="async" alt="Illustration graphique d'un podcast consacré au monde du travail">
+              <img src="assets/images/podcast-microphone.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Micro de studio, photo d&rsquo;illustration d&rsquo;un podcast">
               <span class="article-card__category">Podcast</span>
               <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
               <span class="article-card__duration">06 min</span>
@@ -200,7 +200,7 @@
 
           <article class="article-card" data-category="reportage" data-video="true">
             <div class="article-card__media">
-              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23E7E1D8'/%3E%3Ccircle cx='640' cy='100' r='86' fill='%23D62828' fill-opacity='.45'/%3E%3Cpath d='M0 370h120V245h100v125h83V175h110v195h87V235h108v135h192v80H0Z' fill='%230B1F4B' fill-opacity='.78'/%3E%3C/svg%3E" width="800" height="450" loading="lazy" decoding="async" alt="Illustration graphique d'une enquête sur l'activité économique">
+              <img src="assets/images/workers-factory.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Personnel d&rsquo;usine au travail, photo d&rsquo;illustration">
               <span class="article-card__category">Reportage</span>
               <span class="article-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6V6Z"/></svg></span>
               <span class="article-card__duration">10 min</span>
@@ -242,26 +242,39 @@
       </div>
     </section>
 
+    <section class="container vision-section" aria-label="Mission et vision de JTE Mag">
+      <article class="vision-card">
+        <p class="vision-card__eyebrow">Notre mission</p>
+        <h2>Faire connaître les entreprises</h2>
+        <p>Informer le public congolais sur l'objet social des entreprises publiques et privées, ainsi que sur leur contribution à l'économie nationale.</p>
+      </article>
+      <article class="vision-card">
+        <p class="vision-card__eyebrow">Notre vision</p>
+        <h2>Élargir le champ de connaissance</h2>
+        <p>Rendre la vie des entreprises plus accessible grâce à des contenus journalistiques utiles, vérifiés et proches du public.</p>
+      </article>
+    </section>
+
     <section class="section services-section" id="services" aria-labelledby="services-title">
       <div class="container">
         <div class="section-heading section-heading--simple">
           <h2 id="services-title">Nos services</h2>
         </div>
         <div class="service-grid">
-          <a class="service-card" href="#publications">
-            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800'%3E%3Crect width='600' height='800' fill='%23DCE7F2'/%3E%3Ccircle cx='450' cy='180' r='120' fill='%23D62828' fill-opacity='.48'/%3E%3Cpath d='M0 660h100V450h130v210h95V330h135v330h95V455h100v345H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="600" height="800" loading="lazy" decoding="async" alt="Illustration graphique du journal télévisé">
+          <a class="service-card" href="html/journal.html">
+            <img src="assets/images/camera-reportage.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Cam&eacute;ra de reportage, photo d&rsquo;illustration">
             <span class="service-card__label">Journal télévisé</span>
           </a>
-          <a class="service-card" href="#publications">
-            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800'%3E%3Crect width='600' height='800' fill='%23E3E9DF'/%3E%3Ccircle cx='450' cy='180' r='120' fill='%23D62828' fill-opacity='.48'/%3E%3Cpath d='M0 660h100V450h130v210h95V330h135v330h95V455h100v345H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="600" height="800" loading="lazy" decoding="async" alt="Illustration graphique d'un magazine d'interaction">
+          <a class="service-card" href="html/magazines.html">
+            <img src="assets/images/editorial-meeting.jpg" width="600" height="800" loading="lazy" decoding="async" alt="&Eacute;quipe en r&eacute;union, photo d&rsquo;illustration sur la vie des entreprises">
             <span class="service-card__label">Magazine d'interaction</span>
           </a>
-          <a class="service-card" href="#publications">
-            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800'%3E%3Crect width='600' height='800' fill='%23E8E1D8'/%3E%3Ccircle cx='450' cy='180' r='120' fill='%23D62828' fill-opacity='.48'/%3E%3Cpath d='M0 660h100V450h130v210h95V330h135v330h95V455h100v345H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="600" height="800" loading="lazy" decoding="async" alt="Illustration graphique d'un reportage d'enquête">
+          <a class="service-card" href="html/reportages.html">
+            <img src="assets/images/workers-factory.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Personnel d&rsquo;usine au travail, photo d&rsquo;illustration">
             <span class="service-card__label">Reportages d'enquête</span>
           </a>
-          <a class="service-card" href="#publications">
-            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 800'%3E%3Crect width='600' height='800' fill='%23E4E2F0'/%3E%3Ccircle cx='450' cy='180' r='120' fill='%23D62828' fill-opacity='.48'/%3E%3Cpath d='M0 660h100V450h130v210h95V330h135v330h95V455h100v345H0Z' fill='%230B1F4B' fill-opacity='.8'/%3E%3C/svg%3E" width="600" height="800" loading="lazy" decoding="async" alt="Illustration graphique de scoops et podcasts">
+          <a class="service-card" href="html/scoops_podcasts.html">
+            <img src="assets/images/podcast-microphone.jpg" width="600" height="800" loading="lazy" decoding="async" alt="Micro de studio, photo d&rsquo;illustration d&rsquo;un podcast">
             <span class="service-card__label">Scoops &amp; podcasts</span>
           </a>
         </div>
@@ -323,7 +336,7 @@
         </div>
         <div class="footer-links">
           <h2>Liens rapides</h2>
-          <a href="#accueil">Accueil</a><a href="#journal-tv">Journal TV</a><a href="#publications">Reportages</a><a href="#services">Nos services</a><a href="#a-propos">À propos</a>
+          <a href="#accueil">Accueil</a><a href="html/journal.html">Journal TV</a><a href="html/magazines.html">Magazines</a><a href="html/reportages.html">Reportages</a><a href="html/scoops_podcasts.html">Scoops &amp; podcasts</a><a href="#services">Nos services</a><a href="html/apropos.html">À propos</a>
         </div>
         <div class="footer-links">
           <h2>Espace membres</h2>
@@ -339,6 +352,7 @@
           </div>
         </div>
       </div>
+      <p class="site-footer__credits">Photos d’illustration : Dylan Gillis, Siddharth Govindan, Nathan Dumlao et Israel Palacio / <a href="https://unsplash.com/license">Unsplash, licence</a>.</p>
       <p class="site-footer__copyright">© 2026 JTE Mag. Tous droits réservés. Réalisé par Espoir Compagnie.</p>
     </div>
   </footer>
